@@ -1,0 +1,2 @@
+export const STORE_WA_NUMBER = '6289656773168';
+export const STORE_WA_DISPLAY = '0896-5677-3168';
