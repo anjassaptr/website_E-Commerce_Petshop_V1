@@ -216,7 +216,7 @@ export default function KeranjangPage() {
                   <p className="text-xs text-[#8C8275] mt-0.5">
                     Varian: {product.variant}
                   </p>
-                  <div className="text-xs sm:text-sm font-semibold text-[#5C8738] mt-1.5">
+                  <div className="text-xs sm:text-sm font-semibold text-[#3D2E1E] mt-1.5">
                     {formatRupiah(product.price)}{' '}
                     <span className="text-[#8C8275] font-normal">/ pcs</span>
                   </div>
